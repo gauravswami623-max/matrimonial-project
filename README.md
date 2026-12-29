@@ -36,4 +36,4 @@ A matrimonial web application built with plain PHP, MySQL and Bootstrap 5. Users
 - Delete account
 
 ## Author
-Gaurav, BCA final year student, Bikaner. This is my learning project. I am rebuilding it in Laravel next.
+Gaurav, BCA final year student, Bikaner. This is my learning project.
