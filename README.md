@@ -34,10 +34,6 @@ A matrimonial web application built with plain PHP, MySQL and Bootstrap 5. Users
 
 ## Not Done Yet
 - Delete account
-- Page for sent messages
-- Common navigation bar on all pages
-- Opposite-gender check when opening a profile directly by URL
-- Search, filter and pagination
 
 ## Author
 Gaurav, BCA final year student, Bikaner. This is my learning project. I am rebuilding it in Laravel next.
